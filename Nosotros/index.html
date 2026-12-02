@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros // D.A.P.</title>
+    <style>
+        :root {
+            --bg-color: #090707;
+            --panel-bg: #120d0d;
+            --text-main: #d8cece;
+            --text-muted: #8f8080;
+            --accent-red: #b81d24;
+            --accent-red-bright: #d9262e;
+            --border-color: #2c1b1b;
+            --font-mono: 'Courier New', Courier, monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-mono);
+            line-height: 1.65;
+            min-height: 100vh;
+            padding: 32px 20px;
+        }
+
+        .wrapper {
+            max-width: 760px;
+            margin: 0 auto;
+            background-color: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-top: 3px solid var(--accent-red);
+            padding: 32px 28px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+        }
+
+        .org-tag {
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            color: var(--accent-red-bright);
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            letter-spacing: 3px;
+            font-weight: normal;
+            color: var(--text-main);
+        }
+
+        .back-link {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid var(--border-color);
+            padding: 6px 12px;
+            transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+        }
+
+        .back-link:hover,
+        .back-link:focus-visible {
+            color: #ffffff;
+            border-color: var(--accent-red);
+            background-color: #190d0e;
+            outline: none;
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--accent-red-bright);
+            border-left: 3px solid var(--accent-red);
+            padding-left: 10px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            color: var(--text-main);
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        .directives {
+            list-style: none;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .directives li {
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px 0;
+            font-size: 0.92rem;
+            color: var(--text-main);
+        }
+
+        .directives span {
+            color: var(--accent-red-bright);
+            margin-right: 10px;
+        }
+
+        footer {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+    <main class="wrapper">
+        <header>
+            <div>
+                <div class="org-tag">D.A.P. // DEPARTAMENTO DE ACONTECIMIENTOS PARANORMALES</div>
+                <h1>NOSOTROS</h1>
+            </div>
+            <a href="../index.html" class="back-link">Índice</a>
+        </header>
+
+        <section>
+            <h2>Mandato</h2>
+            <p>El Departamento de Acontecimientos Paranormales opera bajo jurisdicción restringida para investigar, catalogar y contener fenómenos que escapan a los marcos científicos convencionales.</p>
+            <p>Cada incidente registrado se somete a verificación documental, análisis de campo y evaluación de riesgo antes de su archivo definitivo.</p>
+        </section>
+
+        <section>
+            <h2>Principios Operativos</h2>
+            <ul class="directives">
+                <li><span>01</span>Registro objetivo sin especulación ni divulgación no autorizada.</li>
+                <li><span>02</span>Aislamiento inmediato de zonas con alteraciones persistentes.</li>
+                <li><span>03</span>Trazabilidad completa de fuentes, fechas y ubicaciones.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <span>REGISTRO INSTITUCIONAL D.A.P.</span>
+            <span>ACCESO RESTRINGIDO</span>
+        </footer>
+    </main>
+</body>
+                                                                                            </html>
+                                                                                            
