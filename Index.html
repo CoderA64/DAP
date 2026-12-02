@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.A.P.</title>
+    <style>
+        :root {
+            --bg-color: #0a0c0a;
+            --text-main: #c8d6c8;
+            --accent-green: #33ff66;
+            --border-color: #2a382a;
+            --font-mono: 'Courier New', Courier, monospace;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-mono);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .portal {
+            width: 100%;
+            max-width: 420px;
+            border: 1px solid var(--border-color);
+            background-color: #111511;
+            padding: 36px 28px;
+        }
+
+        h1 {
+            color: var(--accent-green);
+            font-size: 2.2rem;
+            letter-spacing: 6px;
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        nav a {
+            display: block;
+            padding: 12px 16px;
+            color: var(--text-main);
+            text-decoration: none;
+            border: 1px solid var(--border-color);
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            background-color: var(--accent-green);
+            color: var(--bg-color);
+            border-color: var(--accent-green);
+            font-weight: bold;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <main class="portal">
+        <h1>D.A.P.</h1>
+        <nav aria-label="Secciones principales">
+            <ul>
+                <li><a href="Nosotros/index.html">Nosotros</a></li>
+                <li><a href="Archivos/index.html">Archivos</a></li>
+                <li><a href="Ubicaciones/index.html">Ubicaciones</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('nav a');
+            links.forEach((link) => {
+                link.addEventListener('mouseenter', () => {
+                    link.dataset.hovered = 'true';
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
